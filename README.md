@@ -1,0 +1,2 @@
+# MPSPRITESSELFPROJECT
+Assets for reference
